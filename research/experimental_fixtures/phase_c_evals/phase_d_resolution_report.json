@@ -1,0 +1,143 @@
+{
+  "HIGH_1_day_zero_and_rollover": {
+    "day_zero_6_of_6": true,
+    "dec_jan_rollover_real_parser": "2027-01-05 -> 2027-01-08 <= 2027-01-08",
+    "sample_636_637_feasibility": {
+      "case_636": true,
+      "case_637": false
+    }
+  },
+  "HIGH_2_h4_ab_and_contaminated": {
+    "aligned_642_643": {
+      "case_642": {
+        "dm_ad191_meets_limit": true,
+        "ab_any_pending": false,
+        "fixed_arm_summary": [
+          "arm_01 [ad_107]: 0.99% (1/101, passes <= 2%)",
+          "arm_02 [ad_191]: partial_window 2.00%..2.00% (passes <= 2%)"
+        ]
+      },
+      "case_643": {
+        "dm_ad191_meets_limit": false,
+        "ab_any_pending": false,
+        "fixed_arm_summary": [
+          "arm_01 [ad_107]: 0.99% (1/101, passes <= 2%)",
+          "arm_02 [ad_191]: partial_window 3.00%..3.00% (fails <= 2%)"
+        ]
+      }
+    },
+    "contaminated_4_of_4": {
+      "case_52": {
+        "all_deliv_ids": [
+          "delivery_621",
+          "delivery_622",
+          "delivery_623"
+        ],
+        "excluded_inelig_ids": [
+          "delivery_623"
+        ]
+      },
+      "case_219": {
+        "all_deliv_ids": [
+          "delivery_539",
+          "delivery_540",
+          "delivery_541"
+        ],
+        "excluded_inelig_ids": [
+          "delivery_541"
+        ]
+      },
+      "case_541": {
+        "all_deliv_ids": [
+          "delivery_711",
+          "delivery_712",
+          "delivery_713"
+        ],
+        "excluded_inelig_ids": [
+          "delivery_713"
+        ]
+      },
+      "case_596": {
+        "all_deliv_ids": [
+          "delivery_577",
+          "delivery_578",
+          "delivery_579"
+        ],
+        "excluded_inelig_ids": [
+          "delivery_579"
+        ]
+      }
+    }
+  },
+  "HIGH_3_typed_numeric_guard": {
+    "sample_fp_rejections": "0/37",
+    "avg_typed_pool_size": 104.2,
+    "hallucination_catch_rate": "12/12",
+    "fn_rate_usd_3_on_37": "10/37 (27.0%)",
+    "fn_rate_usd_10_on_37": "2/37 (5.4%)",
+    "fn_rate_pct_3_on_37": "3/37 (8.1%)"
+  },
+  "HIGH_4_closed_world_stage5": {
+    "det_total": 284,
+    "ai_total": 216,
+    "fail_closed_overflow": 0,
+    "det_breakdown": {
+      "DET_A_ROUTINE": 110,
+      "DET_C1_FUNNEL_EXTRACT": 38,
+      "DET_C2_DECK_ATTRIBUTION": 34,
+      "DET_C3_BREAKDOWN": 44,
+      "DET_C4_FUNNEL_DISAGREE": 12,
+      "DET_C5a_BUCKET2_NV": 10,
+      "DET_C5b_BUCKET3_NV": 6,
+      "DET_C5c_INDIVISIBLE": 10,
+      "DET_C5d_GE_AUDIT": 10,
+      "DET_F09_PENDING": 10
+    },
+    "ai_breakdown": {
+      "AI_AB_TESTS": 96,
+      "AI_ARTWORK_SIGNOFF": 12,
+      "AI_F09_SETTLED_ZERO": 10,
+      "AI_NEW_BRIEF": 1,
+      "AI_PEER_IDEA": 19,
+      "AI_PLACEMENT_REVIEW": 20,
+      "AI_STRUCTURED_PROPOSED_TEST": 54,
+      "AI_Z_KNAPSACK_PLANNED_COUNTS": 2,
+      "AI_Z_OPERATIONAL_VS_SIGNED": 2
+    },
+    "templates_rendered_verified": 284,
+    "dual_stripe_verified": {
+      "case_382": 2,
+      "case_429": 2
+    }
+  },
+  "HIGH_5_LOW_1_hardened_h3": {
+    "scored_414_counts": {
+      "RESIDUAL_SEMANTIC_AI": 94,
+      "PURE_CAP_BOILERPLATE": 280,
+      "CLOSED_FORM_INDIVISIBLE": 20,
+      "CLOSED_FORM_NV_BUCKET2": 20
+    },
+    "residual_exact_limits": 60,
+    "residual_norm_limits": 48,
+    "sample_skips": "0/10",
+    "adversarial_fp_bypasses": "0/16"
+  },
+  "MEDIUM_1_case275_peer": {
+    "case_275_peer_ads": [
+      [
+        "ad_77",
+        "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg"
+      ],
+      [
+        "ad_78",
+        "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg"
+      ]
+    ]
+  },
+  "pass_pow_3_hashes": [
+    "2ebe17a57b729881",
+    "2ebe17a57b729881",
+    "2ebe17a57b729881"
+  ],
+  "elapsed_3x_ms": 671.8
+}

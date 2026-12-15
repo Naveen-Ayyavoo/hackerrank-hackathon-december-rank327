@@ -1,0 +1,167 @@
+{
+  "visual_case_counts": {
+    "F03": 30,
+    "F04": 12,
+    "F05": 20,
+    "F06": 4,
+    "F16": 19,
+    "case_275": 1,
+    "total": 86
+  },
+  "non_visual_vseg_cases": [
+    "case_293",
+    "case_442"
+  ],
+  "predicate_taxonomy_counts": {
+    "copy_or_language": 53,
+    "composition_framing_or_negative_absence": 19,
+    "cta_check": 38,
+    "product_color_finish_count": 30,
+    "video_temporal_or_opening_window": 10,
+    "text_ocr_in_media": 23,
+    "spatial_border_location": 11,
+    "carousel_count_and_slide_order": 2
+  },
+  "omission_bias_risk_cases": 19,
+  "strategy_counts": {
+    "S1_book2_raw_nonempty": 147,
+    "S1_book2_after_det": 136,
+    "S2_asset_only_unique": 60,
+    "S2_broken_same_case_shared_mp4": 12,
+    "S2_broken_global_multiwindow_mp4": 14,
+    "S3_asset_window_card_unique": 66,
+    "S4_asset_window_plus_voi_unique": 66,
+    "S4_voi_unique_windows_saved": 0,
+    "S5_asset_window_plus_det_unique": 65,
+    "S5_det_unique_windows_saved": 1
+  },
+  "broken_shared_mp4_cases": [
+    "case_126",
+    "case_127",
+    "case_192",
+    "case_216",
+    "case_228",
+    "case_249",
+    "case_268",
+    "case_394",
+    "case_456",
+    "case_612",
+    "case_627",
+    "case_71"
+  ],
+  "voi_pruned_ads": [
+    [
+      "case_513",
+      "F04",
+      "ad_101",
+      {
+        "has_ab": false,
+        "o_status": "confirmed",
+        "o_cnt": 138,
+        "s_status": "confirmed",
+        "s_ok": false,
+        "zero_cap": false,
+        "blocked": true
+      }
+    ]
+  ],
+  "det_resolved_evals": [
+    [
+      "case_388",
+      "F03",
+      "ad_216",
+      "det_lang=en"
+    ],
+    [
+      "case_388",
+      "F03",
+      "ad_217",
+      "det_lang=te"
+    ],
+    [
+      "case_455",
+      "F03",
+      "ad_216",
+      "det_lang=en"
+    ],
+    [
+      "case_455",
+      "F03",
+      "ad_217",
+      "det_lang=te"
+    ],
+    [
+      "case_75",
+      "F04",
+      "ad_55",
+      "det_cta_mismatch('Request a demo'!='Learn More')"
+    ],
+    [
+      "case_103",
+      "F04",
+      "ad_54",
+      "det_cta_mismatch('Learn More'!='Request a demo')"
+    ],
+    [
+      "case_162",
+      "F04",
+      "ad_76",
+      "det_cta_mismatch('Book Now'!='Learn More')"
+    ],
+    [
+      "case_188",
+      "F04",
+      "ad_33",
+      "det_media_count_fail(8!=1)"
+    ],
+    [
+      "case_303",
+      "F04",
+      "ad_34",
+      "det_carousel_fail(1<=1)"
+    ],
+    [
+      "case_570",
+      "F04",
+      "ad_13",
+      "det_media_count=1_cta=Install Now"
+    ],
+    [
+      "case_570",
+      "F04",
+      "ad_12",
+      "det_media_count=0_cta=Install Now"
+    ],
+    [
+      "case_625",
+      "F04",
+      "ad_75",
+      "det_cta_mismatch('Learn More'!='Book Now')"
+    ],
+    [
+      "case_326",
+      "F05",
+      "ad_58",
+      "det_text_only_no_media"
+    ],
+    [
+      "case_326",
+      "F05",
+      "ad_61",
+      "det_text_only_no_media"
+    ],
+    [
+      "case_599",
+      "F05",
+      "ad_58",
+      "det_text_only_no_media"
+    ],
+    [
+      "case_599",
+      "F05",
+      "ad_61",
+      "det_text_only_no_media"
+    ]
+  ],
+  "missing_disk_files": []
+}

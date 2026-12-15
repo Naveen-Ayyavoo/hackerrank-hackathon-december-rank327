@@ -1,0 +1,105 @@
+{
+  "config_a_scored_500_states": {
+    "ABSTAINED_REQUIRES_SEMANTIC_AI": 10,
+    "ABSTAINED_REQUIRES_VISUAL_AI": 86,
+    "DECISION_SOLVED_NARRATION_REQUIRES_AI": 120,
+    "FULLY_SOLVED_OFFLINE_DET": 284
+  },
+  "config_a_scored_subbreakdown": {
+    "fully_solved_strict_zero_res": 116,
+    "fully_solved_closed_world_c1_c5_f09": 168,
+    "decision_solved_narration_requires_ai": 120,
+    "abstained_visual_ai": 86,
+    "abstained_semantic_ai": 10
+  },
+  "config_a_sample_37_states": {
+    "ABSTAINED_REQUIRES_SEMANTIC_AI": 32,
+    "ABSTAINED_REQUIRES_VISUAL_AI": 5
+  },
+  "config_a_sample_stage4_math_parity": "37/37",
+  "config_a_abstained_semantic_scored_cases": [
+    "case_138",
+    "case_164",
+    "case_293",
+    "case_323",
+    "case_426",
+    "case_433",
+    "case_442",
+    "case_459",
+    "case_50",
+    "case_88"
+  ],
+  "comparison_table": {
+    "Config_A_Offline_Det_Baseline": {
+      "ai_calls_measured": 0,
+      "breakdown_measured": {
+        "AI-01-Q": 0,
+        "AI-01-L": 0,
+        "AI-02ac_VLM": 0,
+        "AI-02b": 0,
+        "AI-03": 0,
+        "H9_briefs": 0
+      },
+      "stage4_math_parity_on_samples": "37/37 [M]",
+      "scored_fully_solved_offline_det": "284/500 (116 zero-res + 168 closed-world C1..C5/F09) [M]",
+      "scored_decision_solved_narration_needs_ai": "120/500 [M]",
+      "scored_unresolved_abstained": "96/500 (86 visual + 10 semantic) [M]",
+      "sample_unresolved_abstained": "37/37 (5 visual + 32 semantic) [M]",
+      "creative_grounding": "NONE for 86 visual scored + 5 visual sample cases (fail-closed abstention; 0 fabricated claims)",
+      "stage2b_verification_honesty": "0% AI question verification (relies strictly on closed-world structural match for 284; abstains on 10 residual/Z and all 37 samples)",
+      "complexity": "Lowest (pure Python + SQLite ?mode=ro)",
+      "recovery_behavior": "Deterministic fail-closed abstention; zero network retries needed"
+    },
+    "Config_B_UOCA_v31_Unbatched": {
+      "ai_calls_estimated_u004": 798,
+      "ai_calls_with_ai02c_fallback_upper_u004": 817,
+      "breakdown_estimated_u004": {
+        "AI-01-Q": 329,
+        "AI-01-L": 48,
+        "AI-02ac_VLM": "67 (+0..19 fallback)",
+        "AI-02b": 138,
+        "AI-03": 216,
+        "H9_briefs": 0
+      },
+      "stage4_math_parity_on_samples": "37/37 [M]",
+      "requirement_coverage": "100% of 500 scored & 37 sample questions + 48 norm residual limits verified by AI-01 (0/16 adversarial skip bypasses) [M/ESTIMATED - U-004]",
+      "creative_grounding": "Full VisualObservationCard + 25% border strip + pts_ms midpoint sampling + AI-02c omission fallback [ESTIMATED - U-004]",
+      "unresolved_count_projected": "0/500 [ESTIMATED - U-004]",
+      "est_input_tokens_text_stages_u004": 728870,
+      "complexity": "Moderate (N=1 per-item API loop + Stage 2B/3 caches)",
+      "recovery_behavior": "Per-item exponential backoff + 429 jitter"
+    },
+    "Config_C_UOCA_v32_Optimized": {
+      "ai_calls_estimated_u004": 275,
+      "ai_calls_with_ai02c_fallback_upper_u004": 294,
+      "call_reduction_vs_Config_B_pct": 65.5,
+      "breakdown_estimated_u004": {
+        "H9_CampaignKnowledge": "0 AI calls (30/30 SHA-256 verified, -349,458 B LF brief text eliminated)",
+        "AI-01-Q_H10_T2_H8_N8": 37,
+        "AI-01-L_H8_N8": 7,
+        "AI-02ac_VLM_N1": "67 (+0..19 fallback)",
+        "AI-02b_H8_N4": 38,
+        "AI-03_Split_96_N1_plus_120_N4": 126
+      },
+      "stage4_math_parity_on_samples": "37/37 [M]",
+      "requirement_coverage": "100% lossless Stage 2B via H10 Tier-2 AST slot rebinding + 0% same-campaign/mirror co-batching [M/ESTIMATED - U-004]",
+      "creative_grounding": "Identical N=1 VLM VisualObservationCard grounding + N<=4 AI-02b text predicate batching [ESTIMATED - U-004]",
+      "unresolved_count_projected": "0/500 [ESTIMATED - U-004]",
+      "est_input_tokens_text_stages_u004": 355508,
+      "complexity": "Moderate-High (adds H8 round-robin partitioner, batch envelope validator & split recovery, H9 SHA-256 brief compiler, H10 slot AST)",
+      "recovery_behavior": "Valid siblings commit immediately; failed items split in half / N=1 fallback (10/10 injected faults recovered)"
+    }
+  },
+  "disposition": "ACCEPT (Config A serves as an honest, zero-API, fail-closed deterministic baseline solving 284/500 fully offline and 404/500 Stage 4 decisions while abstaining cleanly on 86 visual + 10 residual/Z scored cases and 37/37 uncompiled sample cases; Config C cuts estimated AI calls by ~65% vs Config B without relaxing Stage 1/4 or VLM N=1 isolation).",
+  "pass_pow_3_hashes": [
+    "441616fc9b958e9d",
+    "441616fc9b958e9d",
+    "441616fc9b958e9d"
+  ],
+  "pass_pow_3": true,
+  "elapsed_ms_3x": [
+    222.35,
+    161.93,
+    160.9
+  ]
+}

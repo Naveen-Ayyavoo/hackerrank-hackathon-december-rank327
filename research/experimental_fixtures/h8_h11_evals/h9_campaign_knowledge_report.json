@@ -1,0 +1,297 @@
+{
+  "brief_compilation": {
+    "total_briefs_compiled": 30,
+    "ai_extraction_calls_needed": 0,
+    "ai_extraction_calls_avoided_vs_ai_brief_parser": 30,
+    "excerpt_spans_verified_sha256": "240/240",
+    "roundtrip_briefs_passed": "30/30",
+    "zero_count_rule_counts": {
+      "implicit_undefined_ratio_when_zero": 27,
+      "report_spend_and_zero_outcomes_leave_ratio_blank": 3
+    },
+    "briefs_with_ambiguities": {
+      "campaign_01": [
+        "zero_outcome_display_rule_not_explicitly_stated_in_brief"
+      ],
+      "campaign_02": [
+        "window_duration_not_numerically_specified_in_brief"
+      ],
+      "campaign_03": [
+        "zero_outcome_display_rule_not_explicitly_stated_in_brief"
+      ],
+      "campaign_06": [
+        "window_duration_not_numerically_specified_in_brief"
+      ],
+      "campaign_07": [
+        "deadline_references_unscheduled_operational_event",
+        "window_duration_not_numerically_specified_in_brief",
+        "zero_outcome_display_rule_not_explicitly_stated_in_brief"
+      ],
+      "campaign_08": [
+        "zero_outcome_display_rule_not_explicitly_stated_in_brief"
+      ],
+      "campaign_09": [
+        "window_duration_not_numerically_specified_in_brief",
+        "zero_outcome_display_rule_not_explicitly_stated_in_brief"
+      ],
+      "campaign_10": [
+        "zero_outcome_display_rule_not_explicitly_stated_in_brief"
+      ],
+      "campaign_11": [
+        "window_duration_not_numerically_specified_in_brief"
+      ],
+      "campaign_12": [
+        "zero_outcome_display_rule_not_explicitly_stated_in_brief"
+      ],
+      "campaign_13": [
+        "zero_outcome_display_rule_not_explicitly_stated_in_brief"
+      ],
+      "campaign_14": [
+        "zero_outcome_display_rule_not_explicitly_stated_in_brief"
+      ],
+      "campaign_15": [
+        "zero_outcome_display_rule_not_explicitly_stated_in_brief"
+      ],
+      "campaign_16": [
+        "deadline_references_unscheduled_operational_event",
+        "zero_outcome_display_rule_not_explicitly_stated_in_brief"
+      ],
+      "campaign_17": [
+        "deadline_references_unscheduled_operational_event",
+        "zero_outcome_display_rule_not_explicitly_stated_in_brief"
+      ],
+      "campaign_18": [
+        "zero_outcome_display_rule_not_explicitly_stated_in_brief"
+      ],
+      "campaign_19": [
+        "zero_outcome_display_rule_not_explicitly_stated_in_brief"
+      ],
+      "campaign_20": [
+        "window_duration_not_numerically_specified_in_brief",
+        "zero_outcome_display_rule_not_explicitly_stated_in_brief"
+      ],
+      "campaign_21": [
+        "zero_outcome_display_rule_not_explicitly_stated_in_brief"
+      ],
+      "campaign_22": [
+        "deadline_references_unscheduled_operational_event",
+        "zero_outcome_display_rule_not_explicitly_stated_in_brief"
+      ],
+      "campaign_23": [
+        "zero_outcome_display_rule_not_explicitly_stated_in_brief"
+      ],
+      "campaign_24": [
+        "zero_outcome_display_rule_not_explicitly_stated_in_brief"
+      ],
+      "campaign_25": [
+        "window_duration_not_numerically_specified_in_brief",
+        "zero_outcome_display_rule_not_explicitly_stated_in_brief"
+      ],
+      "campaign_26": [
+        "deadline_references_unscheduled_operational_event"
+      ],
+      "campaign_27": [
+        "deadline_references_unscheduled_operational_event",
+        "zero_outcome_display_rule_not_explicitly_stated_in_brief"
+      ],
+      "campaign_28": [
+        "zero_outcome_display_rule_not_explicitly_stated_in_brief"
+      ],
+      "campaign_29": [
+        "zero_outcome_display_rule_not_explicitly_stated_in_brief"
+      ],
+      "campaign_30": [
+        "zero_outcome_display_rule_not_explicitly_stated_in_brief"
+      ]
+    }
+  },
+  "coverage_and_context_savings_measured": {
+    "scored_requests_covered": "500/500",
+    "sample_requests_covered": "37/37",
+    "naive_all_30_x_500_bytes_crlf": 11420000,
+    "raw_matched_brief_x_500_bytes_crlf": 380758,
+    "raw_matched_brief_x_500_bytes_lf": 371758,
+    "raw_matched_brief_x_329_uniq_q_bytes_lf": 245737,
+    "raw_30_briefs_once_bytes_crlf": 22840,
+    "raw_30_briefs_once_bytes_lf": 22300,
+    "compiled_30_full_json_once_bytes": 104041,
+    "compact_30_slices_once_bytes": 9620,
+    "compact_slices_x_500_bytes": 152144,
+    "repeated_raw_bytes_eliminated_vs_500x_lf": 349458,
+    "repeated_raw_bytes_eliminated_vs_500x_crlf": 357918,
+    "compact_vs_raw_500x_lf_reduction_pct": 59.07,
+    "est_tokens_saved_500x_raw_vs_once_lf": 87364
+  },
+  "precedence_and_stage4_impact": {
+    "scored_overrides": {
+      "budget_override": 500,
+      "objective_override": 24
+    },
+    "sample_overrides": {
+      "budget_override": 37,
+      "deadline_override": 15
+    },
+    "deadline_diffs_count": 15,
+    "stage4_flips_under_correct_precedence_537": 0,
+    "hypothetical_breaks_if_brief_overrode_budget": 537,
+    "hypothetical_breaks_if_brief_overrode_objective": 24,
+    "blank_if_zero_verified_cases": [
+      [
+        "case_168",
+        "ad_28"
+      ],
+      [
+        "case_571",
+        "ad_21"
+      ]
+    ],
+    "conflict_precedence_tests": [
+      [
+        "T1_budget_override_case138",
+        true
+      ],
+      [
+        "T2_objective_override_case36",
+        true
+      ],
+      [
+        "T3_blank_if_zero_aligned_case571",
+        true
+      ],
+      [
+        "T4_blank_if_zero_aligned_case168",
+        true
+      ]
+    ]
+  },
+  "brief_keyword_questions_audit": [
+    {
+      "case_id": "case_216",
+      "split": "scored",
+      "campaign_id": "campaign_09",
+      "has_ab": true,
+      "stage4_allocs": [
+        {
+          "ad_variant_id": "ad_195",
+          "scope": {
+            "scope_id": "scope_1169"
+          },
+          "allocation_usd": 160
+        }
+      ],
+      "stage4_unalloc": 0,
+      "question_snippet": "The California Fold8 team wants to renew one of the two edits actually shown to switchers. Check the video playback window and check the cur",
+      "brief_field_needed": "Stage 3/5 creative/placement alignment + peer creative ideation"
+    },
+    {
+      "case_id": "case_268",
+      "split": "scored",
+      "campaign_id": "campaign_30",
+      "has_ab": true,
+      "stage4_allocs": [
+        {
+          "ad_variant_id": "ad_203",
+          "scope": {
+            "scope_id": "scope_1196"
+          },
+          "allocation_usd": 130
+        }
+      ],
+      "stage4_unalloc": 0,
+      "question_snippet": "The Northeast GitHub Copilot exercise has an available creative slot. Reconcile the served cut with the live brief, summarize the completed ",
+      "brief_field_needed": "Stage 3/5 creative/placement alignment + peer creative ideation"
+    },
+    {
+      "case_id": "case_275",
+      "split": "scored",
+      "campaign_id": "campaign_17",
+      "has_ab": false,
+      "stage4_allocs": [
+        {
+          "ad_variant_id": "ad_76",
+          "scope": {
+            "scope_id": "scope_257"
+          },
+          "allocation_usd": 130
+        }
+      ],
+      "stage4_unalloc": 25,
+      "question_snippet": "The Renault dealer group needs a brief for one new still-image ad for Greater London. What should a small-fleet owner see in the image, and ",
+      "brief_field_needed": "Stage 3/5 creative/placement alignment + peer creative ideation"
+    },
+    {
+      "case_id": "case_456",
+      "split": "scored",
+      "campaign_id": "campaign_09",
+      "has_ab": true,
+      "stage4_allocs": [
+        {
+          "ad_variant_id": "ad_195",
+          "scope": {
+            "scope_id": "scope_1303"
+          },
+          "allocation_usd": 160
+        }
+      ],
+      "stage4_unalloc": 0,
+      "question_snippet": "The California Fold8 team wants to renew one of the two edits actually shown to switchers. Check the video playback window and check the cur",
+      "brief_field_needed": "Stage 3/5 creative/placement alignment + peer creative ideation"
+    },
+    {
+      "case_id": "case_627",
+      "split": "scored",
+      "campaign_id": "campaign_30",
+      "has_ab": true,
+      "stage4_allocs": [
+        {
+          "ad_variant_id": "ad_203",
+          "scope": {
+            "scope_id": "scope_1377"
+          },
+          "allocation_usd": 130
+        }
+      ],
+      "stage4_unalloc": 0,
+      "question_snippet": "The Northeast GitHub Copilot exercise has an available creative slot. Reconcile the served cut with the live brief, summarize the completed ",
+      "brief_field_needed": "Stage 3/5 creative/placement alignment + peer creative ideation"
+    },
+    {
+      "case_id": "case_11",
+      "split": "sample",
+      "campaign_id": "campaign_10",
+      "has_ab": false,
+      "stage4_allocs": [
+        {
+          "ad_variant_id": "ad_47",
+          "scope": {
+            "scope_id": "scope_17"
+          },
+          "allocation_usd": 78
+        },
+        {
+          "ad_variant_id": "ad_48",
+          "scope": {
+            "scope_id": "scope_96"
+          },
+          "allocation_usd": 66
+        }
+      ],
+      "stage4_unalloc": 56,
+      "question_snippet": "NVIDIA's Northeast lead brief cites the largest number of confirmed guide downloads, while the account contract imposes a delivery-success f",
+      "brief_field_needed": "none (refers to NE account scenario; quantitative floor check uses Stage 4 DB)",
+      "sample_rationale_snippet": "The Northeast\u2019s volume leader, ad_48, delivered 20 of 25 guides successfully. That\u2019s 80%, below the 92% floor. Use ad_47 there, which cleared it at 15 of 16."
+    }
+  ],
+  "disposition": "ACCEPT \u2014 Zero AI calls needed (30/30 deterministic CampaignKnowledge with 100% SHA-256 excerpt grounding), eliminates 349,458 B (~87.4k est. tokens) of repeated per-case brief injection, and Request+Evidence precedence keeps Stage 4 100% invariant (0/537 flips).",
+  "pass_pow_3_hashes": [
+    "8b077b6111ece03b",
+    "8b077b6111ece03b",
+    "8b077b6111ece03b"
+  ],
+  "pass_pow_3": true,
+  "elapsed_ms_3x": [
+    280.6,
+    252.19,
+    301.22
+  ]
+}

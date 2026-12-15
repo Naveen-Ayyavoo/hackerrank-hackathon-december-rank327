@@ -1,0 +1,168 @@
+{
+  "phase_c_d_regression_replay": {
+    "scripts_executed": {
+      "eval_h0_h3_routing.py": {
+        "exit_code": 0,
+        "elapsed_ms": 182.44,
+        "status": "PASS"
+      },
+      "eval_h1_h2_visual.py": {
+        "exit_code": 0,
+        "elapsed_ms": 202.75,
+        "status": "PASS"
+      },
+      "eval_h4_h5_h7_narration.py": {
+        "exit_code": 0,
+        "elapsed_ms": 895.9,
+        "status": "PASS"
+      },
+      "eval_h6_unified_solver.py": {
+        "exit_code": 0,
+        "elapsed_ms": 1584.33,
+        "status": "PASS"
+      },
+      "phase_d_resolution_verify.py": {
+        "exit_code": 0,
+        "elapsed_ms": 1437.44,
+        "status": "PASS"
+      }
+    },
+    "key_verified_artifacts": {
+      "ce1_h3_strict_fp": 0,
+      "ce2_shared_mp4_broken_under_s2": 12,
+      "ce3_h4_ab_total": 96,
+      "ce4_sample_parity": 37,
+      "ce4_pass3_hash": true,
+      "ce4_faults_caught": "10/10",
+      "phd_pass3_hashes": [
+        "2ebe17a57b729881",
+        "2ebe17a57b729881",
+        "2ebe17a57b729881"
+      ]
+    }
+  },
+  "clean_room_19_gates": {
+    "G01_official_worked_example_parity": {
+      "passed": true,
+      "score": "37/37"
+    },
+    "G02_temporal_cutoff_no_future_leak": {
+      "passed": true,
+      "lookahead_133": 133,
+      "future_eff_68": 68,
+      "verified": "201/201"
+    },
+    "G03_source_authority_tier1_gt_tier2": {
+      "passed": true,
+      "placeholders": 20,
+      "case_164": 23,
+      "case_323": 13
+    },
+    "G04_latest_report_supersession_case189": {
+      "passed": true,
+      "latest_report_id": "secondary-report_2517",
+      "ad_140_status": "pending",
+      "winner": "ad_139"
+    },
+    "G05_pending_unavailable_zero_distinctions": {
+      "passed": true,
+      "null_outcomes": 62,
+      "null_secs": 77,
+      "count_zero_cases": 10
+    },
+    "G06_scope_isolation": {
+      "passed": true,
+      "inelig_cases": 332,
+      "shared_ad_cross_scope": 208,
+      "leaks": 0
+    },
+    "G07_shared_caps_and_pre_effective_holdback": {
+      "passed": true,
+      "shared_cap_cases": 18,
+      "case_82_earliest_effective": "2026-09-29"
+    },
+    "G08_secondary_floors_and_dual_stripe": {
+      "passed": true,
+      "ge_cases": 10,
+      "case_382_winner": "ad_107",
+      "case_429_unalloc": 140
+    },
+    "G09_indivisible_and_knapsack": {
+      "passed": true,
+      "indivisible_cases": 10,
+      "case_293": 120,
+      "case_442": 100
+    },
+    "G10_multi_bucket_net_value": {
+      "passed": true,
+      "total": 52,
+      "B1": 36,
+      "B2": 10,
+      "B3": 6
+    },
+    "G11_partial_measurement_windows": {
+      "passed": true,
+      "case_642_ad191_pass": true,
+      "case_643_ad191_fail": false
+    },
+    "G12_same_scope_pooling": {
+      "passed": true,
+      "pooled_cases": 10,
+      "dup_dm_keys": 0
+    },
+    "G13_confounded_and_contaminated_ab": {
+      "passed": true,
+      "scored_ab": 96,
+      "confounded": 24,
+      "contaminated": 4
+    },
+    "G14_experiment_cost_and_deadline_feasibility": {
+      "passed": true,
+      "priced_tests": 14,
+      "day_zero": 6,
+      "settled_zero": 20
+    },
+    "G15_creative_and_video_window_grounding": {
+      "passed": true,
+      "media_files": 88,
+      "asset_windows": 65,
+      "shared_mp4": 12,
+      "omission_bias": 19
+    },
+    "G16_evidence_citation_integrity": {
+      "passed": true,
+      "sample_total_refs": 752,
+      "db_refs_verified": 715,
+      "future_leaks": 0
+    },
+    "G17_semantic_requirement_completeness": {
+      "passed": true,
+      "tier1_fp": 0,
+      "tier2_fp": 0,
+      "tier3a_routine_fp": 0,
+      "phd_lim_fp": "0/16"
+    },
+    "G18_allocation_optimality": {
+      "passed": true,
+      "verified_cases": "537/537"
+    },
+    "G19_numerical_consistency_h7_guard": {
+      "passed": true,
+      "sample_fp": "0/37",
+      "hallucinations_caught": "12/12"
+    }
+  },
+  "gates_passed": "19/19",
+  "pass_pow_3_hashes": [
+    "0cfd47e6724d2cbb",
+    "0cfd47e6724d2cbb",
+    "0cfd47e6724d2cbb"
+  ],
+  "pass_pow_3": true,
+  "clean_room_elapsed_ms_3x": [
+    105.22,
+    92.78,
+    95.25
+  ],
+  "total_wall_ms": 5588.9
+}

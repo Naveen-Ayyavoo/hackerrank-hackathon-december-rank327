@@ -1,0 +1,173 @@
+{
+  "question_routing": {
+    "SCORED_500": {
+      "rows": 500,
+      "unique_qs": 329,
+      "total_clauses": 2194,
+      "matched_clauses": 1827,
+      "full_skip_cases": 365,
+      "skipped_unique_qs": 223,
+      "residual_unique_qs": 106
+    },
+    "SAMPLE_37": {
+      "rows": 37,
+      "unique_qs": 37,
+      "total_clauses": 153,
+      "matched_clauses": 36,
+      "full_skip_cases": 0,
+      "skipped_unique_qs": 0,
+      "residual_unique_qs": 37
+    }
+  },
+  "ad_limits_all_active": {
+    "total_rows": 598,
+    "counts": {
+      "PURE_CAP_BOILERPLATE": 378,
+      "CLOSED_FORM_DAY_ZERO": 6,
+      "RESIDUAL_SEMANTIC_AI": 174,
+      "CLOSED_FORM_INDIVISIBLE": 20,
+      "CLOSED_FORM_NV_BUCKET2": 20
+    },
+    "unique": {
+      "PURE_CAP_BOILERPLATE": 42,
+      "CLOSED_FORM_DAY_ZERO": 5,
+      "RESIDUAL_SEMANTIC_AI": 98,
+      "CLOSED_FORM_INDIVISIBLE": 20,
+      "CLOSED_FORM_NV_BUCKET2": 19
+    }
+  },
+  "ad_limits_latest_elig": {
+    "total_rows": 414,
+    "counts": {
+      "CLOSED_FORM_DAY_ZERO": 6,
+      "PURE_CAP_BOILERPLATE": 280,
+      "RESIDUAL_SEMANTIC_AI": 88,
+      "CLOSED_FORM_INDIVISIBLE": 20,
+      "CLOSED_FORM_NV_BUCKET2": 20
+    },
+    "exact_unique": {
+      "CLOSED_FORM_DAY_ZERO": 5,
+      "PURE_CAP_BOILERPLATE": 22,
+      "RESIDUAL_SEMANTIC_AI": 55,
+      "CLOSED_FORM_INDIVISIBLE": 20,
+      "CLOSED_FORM_NV_BUCKET2": 19
+    },
+    "norm_unique": {
+      "CLOSED_FORM_DAY_ZERO": 5,
+      "PURE_CAP_BOILERPLATE": 22,
+      "RESIDUAL_SEMANTIC_AI": 43,
+      "CLOSED_FORM_INDIVISIBLE": 20,
+      "CLOSED_FORM_NV_BUCKET2": 19
+    }
+  },
+  "sample_ad_limits": [
+    [
+      "case_01",
+      "ad_12",
+      55.0,
+      "RESIDUAL_SEMANTIC_AI",
+      "Boston operations cleared up to $55 of additional spend for this placement and variant."
+    ],
+    [
+      "case_17",
+      "ad_71",
+      0.0,
+      "RESIDUAL_SEMANTIC_AI",
+      "The creative names the other market's parlour."
+    ],
+    [
+      "case_17",
+      "ad_74",
+      0.0,
+      "RESIDUAL_SEMANTIC_AI",
+      "The creative names the other market's parlour."
+    ],
+    [
+      "case_17",
+      "ad_72",
+      0.0,
+      "RESIDUAL_SEMANTIC_AI",
+      "The creative names the other market's parlour."
+    ],
+    [
+      "case_16",
+      "ad_69",
+      30.0,
+      "RESIDUAL_SEMANTIC_AI",
+      "The available stock supports only $30 of additional spend for this version in the scope."
+    ],
+    [
+      "case_26",
+      "ad_120",
+      25.0,
+      "RESIDUAL_SEMANTIC_AI",
+      "The available stock supports only $25 of additional spend for this version in the scope."
+    ],
+    [
+      "case_35",
+      "ad_75",
+      0.0,
+      "RESIDUAL_SEMANTIC_AI",
+      "The dealer on this route has no remaining eligible appointments."
+    ],
+    [
+      "case_35",
+      "ad_76",
+      50.0,
+      "RESIDUAL_SEMANTIC_AI",
+      "The dealer can support $50 of additional spend in this window."
+    ],
+    [
+      "case_636",
+      "ad_139",
+      90.0,
+      "RESIDUAL_SEMANTIC_AI",
+      "Signed Northeast rollout clearance for the workflow-led ad."
+    ],
+    [
+      "case_637",
+      "ad_139",
+      120.0,
+      "RESIDUAL_SEMANTIC_AI",
+      "Signed Northeast rollout clearance for the workflow-led ad."
+    ]
+  ],
+  "boilerplate_defects": 0,
+  "adversarial_summary": {
+    "h0_raw_false_positive_skips": [
+      "ADV-Q01",
+      "ADV-Q03",
+      "ADV-Q04",
+      "ADV-Q05",
+      "ADV-Q06",
+      "ADV-Q07",
+      "ADV-Q08",
+      "ADV-Q09",
+      "ADV-Q10"
+    ],
+    "h0_hardened_false_positive_skips": [
+      "ADV-Q10"
+    ],
+    "h3_phase_a_unanchored_fp_skips": [
+      "ADV-L01",
+      "ADV-L02",
+      "ADV-L03",
+      "ADV-L04",
+      "ADV-L05",
+      "ADV-L07",
+      "ADV-L09",
+      "ADV-L10",
+      "ADV-L12"
+    ],
+    "h3_uoca_v3_strict_fp_skips": [],
+    "h3_uoca_v3_strict_fn": []
+  },
+  "context_bytes": {
+    "book2_stage2b_total": 163300,
+    "uoca_v3_stage2b_exact": 149934,
+    "uoca_v3_stage2b_norm": 147056,
+    "h0_stage2b_norm": 71042,
+    "brief_total_dict": 22300,
+    "brief_500_cases_dict": 371758
+  }
+}

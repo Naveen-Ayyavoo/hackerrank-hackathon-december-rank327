@@ -1,0 +1,84 @@
+{
+  "phase1_py_compile": {
+    "files_checked": 6,
+    "status": "PASS"
+  },
+  "phase2_3_static_security_scan": {
+    "secret_hits": [],
+    "status": "PASS"
+  },
+  "phase4_closure_pass_pow_3": {
+    "hashes": [
+      "118df73a8426ff08",
+      "118df73a8426ff08",
+      "118df73a8426ff08"
+    ],
+    "identical": true,
+    "details": {
+      "fix1_h8": {
+        "persistent_n1_bounded_calls": 3,
+        "persistent_n1_fail_closed": true,
+        "numeric_bleed_caught_and_siblings_preserved": true,
+        "real_workload_schema_compatible": true
+      },
+      "fix2_h9": {
+        "briefs_compiled": 30,
+        "ai_calls": 0,
+        "unspecified_fields": 0,
+        "excerpt_span_sha256_verified": 180,
+        "synth_2026_12_22_precedence_preserved": true,
+        "lossless_grounding_avg_bytes": 634.9
+      },
+      "fix3_vlm_reconciliation": {
+        "ce2_s3_unique_asset_windows_pre_det": 66,
+        "ce2_s5_unique_asset_windows_post_det": 65,
+        "h8_unique_asset_windows_incl_case275_peer_ad77": 67,
+        "reconciliation_note": "66 pre-det (85 cases + case_275 campaign ads) + 1 peer image (case_275 ad_77 ranger-72-hour-test-drive.jpg) = 67 pre-det; minus 1 Flipkart language-only (ad_216/217) = 65 (excl ad_77) or 66 (incl ad_77) post-det VLM calls, strictly N=1."
+      },
+      "fix4_clean_room": {
+        "tier1_vs_tier2_conflicts_all_500": 3,
+        "tier1_conflict_cases": [
+          "case_164",
+          "case_323",
+          "case_63"
+        ],
+        "temporal_3_table_total": 201,
+        "temporal_breakdown": {
+          "outcome_lookahead": 53,
+          "secondary_lookahead": 11,
+          "limit_lookahead": 74,
+          "limit_future_effective": 68
+        },
+        "pooled_10_of_10_sums_verified": true,
+        "discrete_28_of_28_independent_optimality": {
+          "knapsack": 2,
+          "indivisible": 10,
+          "bucket2_nv": 10,
+          "bucket3_nv": 6
+        },
+        "sample_37_of_37_clean_room_conservation": 37
+      }
+    }
+  },
+  "phase5_protected_immutability": {
+    "AGENTS.md": "180fc15302d614d0",
+    "problem_statement.md": "f8c59d7c9163c211",
+    "SUBMISSION.md": "8d48027e1c43e7c5",
+    "dataset/marketing_requests.csv": "bd60db76ca825e5e",
+    "dataset/output.csv": "cfe8af54c123f8ac"
+  },
+  "phase6_git_and_code_stubs": {
+    "git_status": [
+      "?? Book_One_Orchestrate_Execution.md",
+      "?? dataset/deliveries.sqlite",
+      "?? research/"
+    ],
+    "code_stubs_bytes": {
+      "code/main.py": 0,
+      "code/evaluation/main.py": 0,
+      "code/evaluation/evaluation.md": 0,
+      "code/evaluation/usage_report.md": 0
+    }
+  },
+  "elapsed_ms": 3134.34
+}

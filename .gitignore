@@ -34,3 +34,6 @@ Thumbs.db
 
 # Runtime artifacts
 *.log
+.cache/
+.checkpoints/
+.dev_runs/

@@ -1,0 +1,208 @@
+{
+  "h4_ab_stats": {
+    "total": 96,
+    "contaminated_inelig_scope": 4,
+    "pooled_clean": 10,
+    "pending": 12,
+    "opaque_without_visual": 30,
+    "confounded": 24,
+    "confound_copy+cta": 16,
+    "confound_cta+media": 8
+  },
+  "h4_opaque_without_visual_cases": [
+    [
+      "case_71",
+      "ab-test_71"
+    ],
+    [
+      "case_78",
+      "ab-test_78"
+    ],
+    [
+      "case_86",
+      "ab-test_86"
+    ],
+    [
+      "case_93",
+      "ab-test_93"
+    ],
+    [
+      "case_126",
+      "ab-test_126"
+    ],
+    [
+      "case_127",
+      "ab-test_127"
+    ],
+    [
+      "case_192",
+      "ab-test_192"
+    ],
+    [
+      "case_216",
+      "ab-test_216"
+    ],
+    [
+      "case_228",
+      "ab-test_228"
+    ],
+    [
+      "case_241",
+      "ab-test_241"
+    ],
+    [
+      "case_246",
+      "ab-test_246"
+    ],
+    [
+      "case_249",
+      "ab-test_249"
+    ],
+    [
+      "case_268",
+      "ab-test_268"
+    ],
+    [
+      "case_305",
+      "ab-test_305"
+    ],
+    [
+      "case_376",
+      "ab-test_376"
+    ],
+    [
+      "case_379",
+      "ab-test_379"
+    ],
+    [
+      "case_388",
+      "ab-test_388"
+    ],
+    [
+      "case_391",
+      "ab-test_391"
+    ],
+    [
+      "case_394",
+      "ab-test_394"
+    ],
+    [
+      "case_397",
+      "ab-test_397"
+    ],
+    [
+      "case_409",
+      "ab-test_409"
+    ],
+    [
+      "case_435",
+      "ab-test_435"
+    ],
+    [
+      "case_454",
+      "ab-test_454"
+    ],
+    [
+      "case_455",
+      "ab-test_455"
+    ],
+    [
+      "case_456",
+      "ab-test_456"
+    ],
+    [
+      "case_536",
+      "ab-test_536"
+    ],
+    [
+      "case_579",
+      "ab-test_579"
+    ],
+    [
+      "case_588",
+      "ab-test_588"
+    ],
+    [
+      "case_612",
+      "ab-test_612"
+    ],
+    [
+      "case_627",
+      "ab-test_627"
+    ]
+  ],
+  "h4_partial_window_ab_cases": [
+    "case_642",
+    "case_643"
+  ],
+  "h4_sample_matches": [
+    {
+      "case_id": "case_01",
+      "comp_id_match": true,
+      "arms_match": true,
+      "varied_pred": [
+        "video attached versus text only"
+      ],
+      "varied_oracle": [
+        "video attached versus text only"
+      ],
+      "held_fixed_len": [
+        7,
+        6
+      ],
+      "missing_oracle_nums": [],
+      "confound_match": true
+    },
+    {
+      "case_id": "case_32",
+      "comp_id_match": true,
+      "arms_match": true,
+      "varied_pred": [
+        "flavor",
+        "composition"
+      ],
+      "varied_oracle": [
+        "flavor",
+        "composition"
+      ],
+      "held_fixed_len": [
+        4,
+        4
+      ],
+      "missing_oracle_nums": [],
+      "confound_match": true
+    }
+  ],
+  "h5_partition_counts": {
+    "A_pure_routine_zero_res": 116,
+    "C2_deck_attribution": 34,
+    "B_F22_standard_ab": 62,
+    "C1_funnel_only_past_extract": 38,
+    "C3_breakdown_explain": 44,
+    "B_structured_proposed_test": 54,
+    "B_F06_amul_ab": 4,
+    "C5_numeric_special": 34,
+    "B_F09_settled_zero_triggers_test": 10,
+    "B_F05_placement_review": 20,
+    "C4_funnel_vs_outcome_disagree": 12,
+    "B_F16_peer_idea": 19,
+    "B_F03_handoff_ab": 30,
+    "B_F04_artwork_signoff": 12,
+    "D_F09_pending_no_test": 10,
+    "B_F99_new_brief_275": 1
+  },
+  "h5_det_252_total": 288,
+  "h5_f22_subtypes": {
+    "F22_credit_single_edit_repeat": 30,
+    "F22_contaminated_or_multideliv_audit": 6,
+    "F22_review_ab_apply_edit": 18,
+    "F22_secondary_fail_followup": 2,
+    "F22_case219_seattle_block_audit": 1,
+    "F22_other": 1,
+    "F22_language_ab": 2,
+    "F22_partial_cohort_lang": 2
+  },
+  "h7_before_derived_rejections": 22,
+  "h7_after_derived_rejections": 0,
+  "h7_remaining_unmatched": []
+}

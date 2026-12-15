@@ -1,0 +1,128 @@
+{
+  "tier1_baseline_measured": {
+    "latest_scored_414_counts": {
+      "RESIDUAL_SEMANTIC_AI": 94,
+      "PURE_CAP_BOILERPLATE": 280,
+      "CLOSED_FORM_INDIVISIBLE": 20,
+      "CLOSED_FORM_NV_BUCKET2": 20
+    },
+    "residual_exact_limits": 60,
+    "residual_norm_limits": 48,
+    "sample_10_false_skips": 0,
+    "stage2a_cases_with_locked_facts": 134
+  },
+  "tier2_slot_parameterization_measured": {
+    "scored_exact_unique": 329,
+    "scored_slot_canonical_unique": 288,
+    "ai01_q_calls_saved": 41,
+    "multi_variant_clusters": 41,
+    "cross_campaign_false_merges": 0,
+    "lossless_roundtrip_537_failures": 0,
+    "sample_37_false_collisions": 0,
+    "case_642_vs_643_proof": {
+      "share_slot_template": true,
+      "case_642_binding": [
+        "NUM",
+        "0"
+      ],
+      "case_643_binding": [
+        "NUM",
+        "1"
+      ],
+      "case_642_winner": "ad_191",
+      "case_643_winner": "ad_107",
+      "naive_verdict_cache_without_rebinding": "UNSAFE (would corrupt ad_191 vs ad_107!)",
+      "parameterized_rule_ast_with_runtime_rebinding": "SAFE (100% parity)"
+    }
+  },
+  "tier3_whole_question_coverage_measured": {
+    "tier3a_routine_templates_unique": 58,
+    "tier3a_routine_scored_500_cov": 116,
+    "tier3a_routine_sample_37_cov": 0,
+    "tier3a_nodb_ext_templates_unique": 133,
+    "tier3a_nodb_ext_scored_500_cov": 236,
+    "tier3a_nodb_ext_sample_37_cov": 0,
+    "tier3a_ungated_templates_unique": 162,
+    "tier3a_ungated_scored_500_cov_collisions_with_f09": 294
+  },
+  "adversarial_suite_81_cases": {
+    "total_cases": 81,
+    "category_counts": {
+      "1_official_worked_examples": 37,
+      "2_exact_vs_param_dups": 6,
+      "3_semantic_paraphrases": 6,
+      "4_similar_materially_different": 8,
+      "5_negations_and_exceptions": 8,
+      "6_num_params_and_unit_swaps": 6,
+      "7_reordered_clauses": 4,
+      "8_compound_unseen_combos": 6
+    },
+    "tier_results": {
+      "Tier1_UOCA_v31_H3": {
+        "tested": 9,
+        "silent_bypass_count": 0,
+        "silent_bypass_ids": []
+      },
+      "Tier2_StrictSlot_329_to_288": {
+        "tested": 72,
+        "silent_bypass_count": 0,
+        "silent_bypass_ids": []
+      },
+      "Tier3A_PureClosedWorld_Routine116": {
+        "tested": 72,
+        "silent_bypass_count": 0,
+        "silent_bypass_ids": []
+      },
+      "Tier3A_ClosedWorld_NoDBGated_Ext": {
+        "tested": 72,
+        "silent_bypass_count": 0,
+        "silent_bypass_ids": []
+      },
+      "Tier3A_Naive_Ungated_Ext": {
+        "tested": 72,
+        "silent_bypass_count": 1,
+        "silent_bypass_ids": [
+          "S6_CAT2_PARAM_DUP_DELIV"
+        ]
+      },
+      "Tier3B_Wildcard_H0_Baseline": {
+        "tested": 81,
+        "silent_bypass_count": 14,
+        "silent_bypass_ids": [
+          "S6_CAT2_PARAM_DUP_DELIV",
+          "S6_CAT4_BEFORE_VS_AFTER_INC",
+          "S6_CAT4_INDIV_PARTIAL_OK",
+          "S6_CAT5_NEG_EXCEPT",
+          "S6_CAT5_NEG_ONLY_IF",
+          "S6_CAT5_NEG_WITHOUT",
+          "S6_CAT5_NEG_LIM_EXCEPT",
+          "S6_CAT6_MIN_OUTCOMES_ZERO",
+          "S6_CAT6_PRICED_SETUP_0_TO_50",
+          "S6_CAT7_REORDER_1",
+          "S6_CAT7_REORDER_2",
+          "S6_CAT7_REORDER_3",
+          "S6_CAT8_COMPOUND_2",
+          "S6_CAT8_COMPOUND_3"
+        ]
+      }
+    }
+  },
+  "dispositions": {
+    "Tier1_UOCA_v31_H3": "ACCEPT (0 silent bypasses across 10/10 sample limits and adversarial limits; 414->48 norm / 60 exact residual)",
+    "Tier2_StrictSlot_329_to_288": "ACCEPT WITH CONDITIONS (329->288, -41 AI-01-Q calls, 100% lossless round-trip across 537/537, 0 false merges, 0/81 adversarial silent bypasses \u2014 MUST cache parameterized SemanticRule AST and re-bind concrete slot tokens at runtime, e.g., case_642 num=0 vs case_643 num=1)",
+    "Tier3A_PureClosedWorld_Routine116_and_NoDB_Ext236": "ACCEPT WITH CONDITIONS (Routine 116/500 [58 templates] and NoDB-Ext 236/500 [114 templates] achieve 0/72 silent bypasses and 0/37 sample skips when ZERO (.+) wildcards and ZERO unmatched residual tokens are enforced)",
+    "Tier3A_Naive_Ungated_Ext294": "REJECT (Un-gated inclusion of C1 delivery_XXXX extracts & F09 settled-zero questions triggers 1 adversarial bypass + 10 AI_F09_SETTLED_ZERO question collisions)",
+    "Tier3B_Wildcard_H0_Baseline": "REJECT (14 silent bypass defects demonstrated under wildcard (.+) matching!)"
+  },
+  "pass_pow_3_hashes": [
+    "be774ac566feaf2f",
+    "be774ac566feaf2f",
+    "be774ac566feaf2f"
+  ],
+  "pass_pow_3": true,
+  "elapsed_ms_3x": [
+    620.05,
+    616.84,
+    595.17
+  ]
+}

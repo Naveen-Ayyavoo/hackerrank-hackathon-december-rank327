@@ -1,0 +1,22 @@
+[project]
+name = "uoca-v32"
+version = "0.1.0"
+description = "UOCA-v3.2 campaign budget allocation agent for HackerRank Orchestrate December 2026"
+requires-python = ">=3.13,<3.14"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+markers = [
+    "live: tests requiring live LLM/VLM API credentials (U-004 gated)",
+]
+
+[tool.ruff]
+target-version = "py313"
+line-length = 100
+src = ["agent", "evaluation", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "W"]
+ignore = []

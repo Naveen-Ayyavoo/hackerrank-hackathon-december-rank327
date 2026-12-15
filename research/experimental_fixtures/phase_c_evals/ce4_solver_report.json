@@ -1,0 +1,22 @@
+{
+  "pass3_deterministic_hash_match": true,
+  "runtime_ms_537_cases": [
+    67.07,
+    61.21,
+    73.19
+  ],
+  "sample_parity_37": 37,
+  "scored_parity_vs_exp5": 499,
+  "baseline_diff_cases": [
+    "case_642"
+  ],
+  "temporal_invariance_pass": "201/201",
+  "multi_delivery_pooling_cases": 10,
+  "cross_scope_isolated_cases": 332,
+  "dup_dm_keys": 0,
+  "zero_cap_breaches": 0,
+  "count0_checked": 10,
+  "count0_bad": 0,
+  "permutation_invariance": "3/3",
+  "fault_injection_caught": "10/10"
+}

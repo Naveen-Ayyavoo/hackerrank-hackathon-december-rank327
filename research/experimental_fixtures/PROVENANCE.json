@@ -1,0 +1,208 @@
+{
+  "preserved_at_utc": "2026-12-13T05:30:53.922001+00:00",
+  "preserved_by_conversation_id": "58594cde-9e87-4d19-8740-8bd311a24de0",
+  "development_only": true,
+  "excluded_from_production_and_code_zip": true,
+  "bundles": {
+    "phase_c_evals": {
+      "source_dir": "C:\\Users\\navee\\.gemini\\antigravity\\brain\\3dfb112d-3049-4bb3-8ce8-a7db20bf2f87\\scratch\\phase_c_evals",
+      "dest_dir": "D:\\Orchestrate_Dec\\PROJECT\\research\\experimental_fixtures\\phase_c_evals",
+      "source_conversation_id": "3dfb112d-3049-4bb3-8ce8-a7db20bf2f87",
+      "purpose": "UOCA-v3.1 Phase C/D empirical validation scripts and reports (H0-H7)",
+      "file_count": 12,
+      "files": [
+        {
+          "filename": "ce1_routing_report.json",
+          "bytes": 4198,
+          "sha256": "fe976d7d09e8494c9d205711193b188af5c8287addff6e3d2e369101ec088801",
+          "source_untouched_verified": true,
+          "copy_parity_verified": true
+        },
+        {
+          "filename": "ce2_visual_report.json",
+          "bytes": 3233,
+          "sha256": "cbc2c4dedc83bde1f51e03b85877cdebdea2b669e5d5d01e0762046e5bbf07c4",
+          "source_untouched_verified": true,
+          "copy_parity_verified": true
+        },
+        {
+          "filename": "ce3_narration_report.json",
+          "bytes": 3832,
+          "sha256": "3a5de8c19e2fc838ea27b8ebd484dabef8c0c1dadc33a15c42156247e662478e",
+          "source_untouched_verified": true,
+          "copy_parity_verified": true
+        },
+        {
+          "filename": "ce4_solver_report.json",
+          "bytes": 512,
+          "sha256": "1a7b3f3406f50cd358c430d10e389488c55e89d65ba2d87dd992885008e1a59d",
+          "source_untouched_verified": true,
+          "copy_parity_verified": true
+        },
+        {
+          "filename": "eval_definitions.md",
+          "bytes": 5968,
+          "sha256": "45c01ce01d117f120a6edc122bdb935bd9aba1f60166819d7636f0a40510bc19",
+          "source_untouched_verified": true,
+          "copy_parity_verified": true
+        },
+        {
+          "filename": "eval_h0_h3_routing.py",
+          "bytes": 41969,
+          "sha256": "0172100491507c183131428a35048cf318906d31dda236adb5d9441969de12b1",
+          "source_untouched_verified": true,
+          "copy_parity_verified": true
+        },
+        {
+          "filename": "eval_h1_h2_visual.py",
+          "bytes": 29251,
+          "sha256": "92a02904b4bb9ad33656fe4c58794221c5da81ffa9d7899a97af344a6e33e372",
+          "source_untouched_verified": true,
+          "copy_parity_verified": true
+        },
+        {
+          "filename": "eval_h4_h5_h7_narration.py",
+          "bytes": 39750,
+          "sha256": "2c0f76227b289337249b9d20a4c3065a615f101fa8895478b2ef4dff77242cd3",
+          "source_untouched_verified": true,
+          "copy_parity_verified": true
+        },
+        {
+          "filename": "eval_h6_unified_solver.py",
+          "bytes": 54578,
+          "sha256": "b57d9e52a35a8990f89568a86ea38a06b19d4eb0c8978be9ac1afe995400cdf6",
+          "source_untouched_verified": true,
+          "copy_parity_verified": true
+        },
+        {
+          "filename": "phase_c_validation_report.md",
+          "bytes": 11877,
+          "sha256": "e0552d741bfc1dcf6e6642b9f00cb59c1af4c07f20e8ff86c2632ad4bb5871cc",
+          "source_untouched_verified": true,
+          "copy_parity_verified": true
+        },
+        {
+          "filename": "phase_d_resolution_report.json",
+          "bytes": 3812,
+          "sha256": "84cbde83c63efc36b8aa04d8897159d083b6a7d57da79f09f43415d79f1480f5",
+          "source_untouched_verified": true,
+          "copy_parity_verified": true
+        },
+        {
+          "filename": "phase_d_resolution_verify.py",
+          "bytes": 44284,
+          "sha256": "ef8925c926c8971eaaf8f60f893251b1c4e212b83b7b81710a9e4e2e27ac7120",
+          "source_untouched_verified": true,
+          "copy_parity_verified": true
+        }
+      ]
+    },
+    "h8_h11_evals": {
+      "source_dir": "C:\\Users\\navee\\.gemini\\antigravity\\brain\\824ef46c-ee2f-4311-b735-add4418eac5a\\scratch\\h8_h11_evals",
+      "dest_dir": "D:\\Orchestrate_Dec\\PROJECT\\research\\experimental_fixtures\\h8_h11_evals",
+      "source_conversation_id": "824ef46c-ee2f-4311-b735-add4418eac5a",
+      "purpose": "UOCA-v3.2 H8-H11 & Section 8 cross-experiment validation and freeze verification scripts/reports",
+      "file_count": 14,
+      "files": [
+        {
+          "filename": "eval_definitions_v32.md",
+          "bytes": 10716,
+          "sha256": "e795a7c37b03e954b395d813ea2cf93d1af8b7879efd6524662d97edbc71b2b0",
+          "source_untouched_verified": true,
+          "copy_parity_verified": true
+        },
+        {
+          "filename": "eval_h10_semantic_rules.py",
+          "bytes": 45170,
+          "sha256": "2e34295b3076bf68e4f26f57ce7ce31fccfbcb47fff34f29d0bc9256904dfb49",
+          "source_untouched_verified": true,
+          "copy_parity_verified": true
+        },
+        {
+          "filename": "eval_h11_offline_baseline.py",
+          "bytes": 20839,
+          "sha256": "54700b04a7a57b68854d9c5a692cc49a8301fddda2b311e37e3410ee751519d7",
+          "source_untouched_verified": true,
+          "copy_parity_verified": true
+        },
+        {
+          "filename": "eval_h8_batching.py",
+          "bytes": 43694,
+          "sha256": "e1755543bb3fdbe508f10acff4b750f29ff53d3dd7765d551749b0493febe97d",
+          "source_untouched_verified": true,
+          "copy_parity_verified": true
+        },
+        {
+          "filename": "eval_h9_campaign_knowledge.py",
+          "bytes": 25206,
+          "sha256": "54ad41a3040deacc35c5bf346963b1f5adde866577ad30da179a8b7108291d81",
+          "source_untouched_verified": true,
+          "copy_parity_verified": true
+        },
+        {
+          "filename": "eval_report_v32.md",
+          "bytes": 19408,
+          "sha256": "2438c89abcf86b2f377cde4ccbd9f638949e42b25c97c9d3ee415fd0e8ae1b16",
+          "source_untouched_verified": true,
+          "copy_parity_verified": true
+        },
+        {
+          "filename": "eval_section8_gates.py",
+          "bytes": 37967,
+          "sha256": "902ad419c69c0a8c13cf4f03f4d00ad1391e4cb2cc149da28acd48c6b61719aa",
+          "source_untouched_verified": true,
+          "copy_parity_verified": true
+        },
+        {
+          "filename": "h10_semantic_rules_report.json",
+          "bytes": 4665,
+          "sha256": "d428ed319609f767a34d0986208a950cc45bbcfa483fb94470efad2492af8ae0",
+          "source_untouched_verified": true,
+          "copy_parity_verified": true
+        },
+        {
+          "filename": "h11_offline_baseline_report.json",
+          "bytes": 4848,
+          "sha256": "1e06416da46a0b6368e9f84abac15622dd66c31ac5dd13acf51915a7a46f1e3b",
+          "source_untouched_verified": true,
+          "copy_parity_verified": true
+        },
+        {
+          "filename": "h8_batching_report.json",
+          "bytes": 25702,
+          "sha256": "036ddd60e4897d045e4b6477a3505cbb8503b26f9c3c6ccd2faaff3f6d6cc7af",
+          "source_untouched_verified": true,
+          "copy_parity_verified": true
+        },
+        {
+          "filename": "h9_campaign_knowledge_report.json",
+          "bytes": 10245,
+          "sha256": "1839adbc30031143c982ede56e20130bfc6e6f3c7b1c9f87e5e5853d09acc63c",
+          "source_untouched_verified": true,
+          "copy_parity_verified": true
+        },
+        {
+          "filename": "section8_gates_report.json",
+          "bytes": 4270,
+          "sha256": "34916c81d5cb4be56f35aa4605ab3096d603bff15ea496ecb29f374641a9fb47",
+          "source_untouched_verified": true,
+          "copy_parity_verified": true
+        },
+        {
+          "filename": "verification_loop_freeze_report.json",
+          "bytes": 2644,
+          "sha256": "b535531be30ac81697e30308b8c1f6363a42619ac08c4d5f20777e9064af8792",
+          "source_untouched_verified": true,
+          "copy_parity_verified": true
+        },
+        {
+          "filename": "verify_uoca_v32_freeze.py",
+          "bytes": 34824,
+          "sha256": "1ee866bdbfb472e121cd8df225626981073991efa068b1f71e72be577029544a",
+          "source_untouched_verified": true,
+          "copy_parity_verified": true
+        }
+      ]
+    }
+  }
+}
